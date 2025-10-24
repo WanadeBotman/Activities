@@ -1,0 +1,68 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Hero Section with Gradient */
+.hero{
+  padding: 80px 20px;
+  color: #3e2723;
+  background: linear-gradient(to right, rgb(157, 148, 136), #3e2723);
+}
+
+.hero h1{
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.hero p{
+  color: rgb(33, 33, 33);
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+.cta-btn{
+  background-color: #6f4e37;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.2em;
+  cursor: pointer;
+}
+
+.cta-btn:hover{
+  background-color: #5a3e2b;
+}
+
+.cta-btn:active{
+  background-color: #4e342e;
+}
+
+/* Gallery section */
+        .gallery {
+            padding: 50px 20px;
+            background: #fffaf0;
+        }
+
+        .gallery h2 {
+            margin-bottom: 20px;
+            font-size: 2rem;
+            color: #4e342e;
+        }
+
+        .coffee-img {
+            max-width: 300px;
+            border-radius: 12px;
+        }
+        /*Add your CSS here */
+        .coffee-img{
+            filter: scale(1.0);
+        }
+
+          .coffee-img:hover{
+            transform: scale(1.1);
+            box-shadow: 1px  1px 5px rgba(0, 0, 0, 0.3);
+        }
